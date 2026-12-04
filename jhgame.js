@@ -3,7 +3,7 @@
 //openthat.showModal()
 let x;
 let y;
-document.getElementById("button").onclick =
+document.getElementById("eqportion").onclick =
 function numSum() {
     x = Math.floor(Math.random() * 20) + 1
     y = Math.floor(Math.random() * 20) + 1
@@ -15,10 +15,10 @@ function numSum() {
     document.getElementById("equation").innerHTML += " = "
 }
 //callback the answer to the equation above
-const inputAns = document.getElementById("ans");
-const clickIt = document.getElementById("sumbitted");
-clickIt.addEventListener("click", () => {
-    const compare = inputAns.value; 
+const usrEqAns = document.getElementById("ans");
+const usrEqSubmit = document.getElementById("sumbitted");
+usrEqSubmit.addEventListener("click", () => {
+    const compare = usrEqAns.value; 
     document.getElementById("yo").innerHTML += compare + "bro"
 });
 
