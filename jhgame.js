@@ -73,6 +73,8 @@ ansCountdown.unshift("5", "4");
 
 
 
+const testDate = new Date();
+document.getElementById("tester").innerHTML += testDate;
 //commeting out to CHECK SAVE THIS CODE
    // function checkEqAns() = {
         // if(usrEqAns.value === eqAns) {
