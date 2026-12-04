@@ -17,6 +17,19 @@ function numSum() {
     document.getElementById("equation").innerHTML += y;
     document.getElementById("equation").innerHTML += " = "
 
+//   const usrEqAns = document.getElementById("ans");
+// const usrEqSubmit = document.getElementById("sumbitted");
+// usrEqSubmit.addEventListener("click", () => {
+//     const compare = usrEqAns.value; 
+//     document.getElementById("yo").innerHTML += compare 
+
+//     if(usrEqAns.value != eqAns) {
+//             return document.getElementById("wrong").showModal();
+//         } else {
+//             return document.getElementById("correct").showModal();
+//         }
+// });
+
     //return x + y;
     //return eqAns = x + y;
     //thie was added
@@ -40,7 +53,22 @@ const usrEqSubmit = document.getElementById("sumbitted");
 usrEqSubmit.addEventListener("click", () => {
     const compare = usrEqAns.value; 
     document.getElementById("yo").innerHTML += compare 
+
+    if(usrEqAns.value != eqAns) {
+            return document.getElementById("wrong").showModal();
+        } else {
+            return document.getElementById("correct").showModal();
+        }
 });
+//commeting out to CHECK SAVE THIS CODE
+   // function checkEqAns() = {
+        // if(usrEqAns.value === eqAns) {
+        //     document.getElementById("correct").showModal();
+        // } else {
+        //     document.getElementById("wrong").showModal();
+        // }
+        
+   // }
 
 //function showEqAns() { 
    // numSum();
@@ -60,6 +88,7 @@ usrEqSubmit.addEventListener("click", () => {
 }
 //numSum(x + y);
 //set and if else statemen that sends an alert if the answer is wrong/right from input
+
 
 /*const form = document.getElementById("dialog")
 
