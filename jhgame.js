@@ -52,7 +52,12 @@ const usrEqAns = document.getElementById("ans");
 const usrEqSubmit = document.getElementById("sumbitted");
 usrEqSubmit.addEventListener("click", () => {
     const compare = usrEqAns.value; 
-    document.getElementById("yo").innerHTML += compare 
+    //document.getElementById("yo").innerHTML += compare
+const insertUsrAns = document.querySelectorAll('.yo');
+//.innerHTML = compare
+for (let i = 0; i < insertUsrAns.length; i++) {
+    insertUsrAns[i].innerHTML = compare;
+}
 
     if(usrEqAns.value != eqAns) {
             return document.getElementById("wrong").showModal();
