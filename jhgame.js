@@ -17,6 +17,8 @@ function numSum() {
     document.getElementById("equation").innerHTML += y;
     document.getElementById("equation").innerHTML += " = "
 
+   
+
 //   const usrEqAns = document.getElementById("ans");
 // const usrEqSubmit = document.getElementById("sumbitted");
 // usrEqSubmit.addEventListener("click", () => {
@@ -36,6 +38,16 @@ function numSum() {
     //return eqAns;
     //so was the closing bracket
 }
+
+ ///This line i being added to test somethimg
+let timer = 31;
+setInterval(() => {
+    do {timer-- +1;
+    document.getElementById("numbers").innerHTML = timer;
+    document.getElementById("numbers").style.float = "right";
+    } while (timer < 0);
+},1000);
+////added line above
 //eqAns = console.log(numSum());
 /*
     document.getElementById("question").innerHTML = "What is the solution?";
@@ -58,6 +70,9 @@ const insertUsrAns = document.querySelectorAll('.yo');
 for (let i = 0; i < insertUsrAns.length; i++) {
     insertUsrAns[i].innerHTML = compare;
 }
+
+
+
 
     if(usrEqAns.value != eqAns) {
             return document.getElementById("wrong").showModal();
@@ -82,13 +97,13 @@ for (let i = 0; i < insertUsrAns.length; i++) {
 
 // }
 // ,1000);
-
-let timer = 31;
-setInterval(() => {
-    do {timer-- +1;
-    document.getElementById("numbers").innerHTML = timer;
-    } while (timer < 0);
-},1000);
+////////THIS IT THE TIMER CREATED BELOW
+// let timer = 31;
+// setInterval(() => {
+//     do {timer-- +1;
+//     document.getElementById("numbers").innerHTML = timer;
+//     } while (timer < 0);
+// },1000);
 
 // let timer = 30;
 // setInterval(() => {
