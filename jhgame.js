@@ -67,20 +67,35 @@ for (let i = 0; i < insertUsrAns.length; i++) {
 });
 
 //const arr1 = ["...", "play", "Jeopardy", "!"];
-const ansCountdown = ["3", "2", "1"];
-ansCountdown.push("REVEAL");
-ansCountdown.unshift("5", "4");
-const counting = document.getElementById("numbers").innerHTML += "four";
-let i = 0;
-const countIt = setinterval(() => {
-    if (i < ansCountdown.length) {
-        counting.innerHTML = ansCountdown[i];
-        i++;
-    } else {
-        clearInterval(countIt);
-    }
+// const ansCountdown = ["3", "2", "1"]
+// // ansCountdown.push("REVEAL");
+// // ansCountdown.unshift("5", "4");
+// const counting = document.getElementById("numbers");
+// let i = 0;
+// const countIt = setinterval(() => {
+//     if (i < ansCountdown.length) {
+//         counting.textContent = ansCountdown[i];
+//         i++;
+//     } else {
+//         clearInterval(countIt);
+//     }
 
-});
+// }
+// ,1000);
+
+let timer = 31;
+setInterval(() => {
+    do {timer-- +1;
+    document.getElementById("numbers").innerHTML = timer;
+    } while (timer < 0);
+},1000);
+
+// let timer = 30;
+// setInterval(() => {
+//     while (timer > 0) {
+//         timer--;
+//     document.getElementById("numbers").innerHTML = timer;
+// },1000);
 
 
 // const ran;
