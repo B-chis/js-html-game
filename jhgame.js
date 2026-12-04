@@ -70,11 +70,30 @@ for (let i = 0; i < insertUsrAns.length; i++) {
 const ansCountdown = ["3", "2", "1"];
 ansCountdown.push("REVEAL");
 ansCountdown.unshift("5", "4");
+const counting = document.getElementById("numbers").innerHTML += "four";
 
 
-
+// const ran;
+// function randomDate(start , end) {
+    
+//     const end = Date.now;
+//     const start;
+    
+    
+//     end.getTime() - start.getTime()
+// }
 const testDate = new Date();
+
+const day = Math.floor(Math.random()* 30) + 1
+const month = Math.floor(Math.random()* 12) + 1
+const year = 
+
 document.getElementById("tester").innerHTML += testDate;
+
+
+
+
+//}
 //commeting out to CHECK SAVE THIS CODE
    // function checkEqAns() = {
         // if(usrEqAns.value === eqAns) {
