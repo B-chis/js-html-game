@@ -72,7 +72,7 @@ ansCountdown.push("REVEAL");
 ansCountdown.unshift("5", "4");
 const counting = document.getElementById("numbers").innerHTML += "four";
 let i = 0;
-const countIt = setinterval() => {
+const countIt = setinterval(() => {
     if (i < ansCountdown.length) {
         counting.innerHTML = ansCountdown[i];
         i++;
@@ -80,7 +80,7 @@ const countIt = setinterval() => {
         clearInterval(countIt);
     }
 
-}
+});
 
 
 // const ran;
