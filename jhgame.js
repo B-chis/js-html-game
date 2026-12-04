@@ -24,8 +24,8 @@ function numSum() {
 let timer = 31;
 setInterval(() => {
     do {timer-- +1;
-    document.getElementById("numbers").innerHTML = timer;
-    document.getElementById("numbers").style.float = "right";
+    document.getElementById("timer-count").innerHTML = timer;
+    document.getElementById("timer-count").style.float = "right";
     } while (timer < 0);
 },1000);
 ////added line above
