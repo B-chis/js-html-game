@@ -3,25 +3,56 @@
 //openthat.showModal()
 let x;
 let y;
+let eqAns;
 document.getElementById("eqportion").onclick =
 function numSum() {
     x = Math.floor(Math.random() * 20) + 1
     y = Math.floor(Math.random() * 20) + 1
+    eqAns = x + y;
+    document.getElementById("correctEqA").innerHTML = eqAns;
 
     document.getElementById("question").innerHTML = "What is the solution?";
     document.getElementById("equation").innerHTML = x;
     document.getElementById("equation").innerHTML += " + ";
     document.getElementById("equation").innerHTML += y;
     document.getElementById("equation").innerHTML += " = "
+
+    //return x + y;
+    //return eqAns = x + y;
+    //thie was added
+    //return eqAns;
+    //so was the closing bracket
 }
+//eqAns = console.log(numSum());
+/*
+    document.getElementById("question").innerHTML = "What is the solution?";
+    document.getElementById("equation").innerHTML = x;
+    document.getElementById("equation").innerHTML += " + ";
+    document.getElementById("equation").innerHTML += y;
+    document.getElementById("equation").innerHTML += " = "
+*/
+    //eqAns = (x + y);
+//this closing bracket was deleted 
+//  }
 //callback the answer to the equation above
 const usrEqAns = document.getElementById("ans");
 const usrEqSubmit = document.getElementById("sumbitted");
 usrEqSubmit.addEventListener("click", () => {
     const compare = usrEqAns.value; 
-    document.getElementById("yo").innerHTML += compare + "bro"
+    document.getElementById("yo").innerHTML += compare 
 });
 
+//function showEqAns() { 
+   // numSum();
+
+    //console.log(eqAns);
+    //eqAns = numSum(x + y);
+    //SAVE THE BOTTOM CODE!!
+    //document.getElementById("correctEqA").innerHTML += eqAns;
+//}
+//numSum();
+//showEqAns();
+//showEqAns.insertAdjacentText(eqAns);
 /*async function answersthe() {
     const ansq = await numSum();
     numSum 

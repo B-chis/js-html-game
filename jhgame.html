@@ -35,10 +35,19 @@
 <section>
     <button command="show-modal" commandfor="wrong" id="notright">wrong</button>
 <dialog id="wrong">
-        <p id="yo">Wrong answer forehead</p>
-        <button commandfor="wrong" command="close">close it</button>
+        <h2>Your answer <span id="yo"> </span></h2>
+        <h2>is <span id="wrong">Wrong</span></h2>
+        The correct answer is <span id="correctEqA"> </span>
+        <p id="no">Wrong answer forehead</p>
+        <button commandfor="wrong" command="close">What's next?</button>
     </dialog>
-
+<button command="show-modal" commandfor="correct" id="isright">correct</button>
+<dialog id="correct">
+        <h2>Your answer <span id="yo"> </span></h2>
+        <h2>is <span id="correct">Correct!</span></h2>
+        <p id="yes">Wrong answer forehead</p>
+        <button commandfor="correct" command="close">What's next?</button>
+    </dialog>
 </section>
     
    <!-----
