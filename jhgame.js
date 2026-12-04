@@ -65,6 +65,14 @@ for (let i = 0; i < insertUsrAns.length; i++) {
             return document.getElementById("correct").showModal();
         }
 });
+
+//const arr1 = ["...", "play", "Jeopardy", "!"];
+const ansCountdown = ["3", "2", "1"];
+ansCountdown.push("REVEAL");
+ansCountdown.unshift("5", "4");
+
+
+
 //commeting out to CHECK SAVE THIS CODE
    // function checkEqAns() = {
         // if(usrEqAns.value === eqAns) {
