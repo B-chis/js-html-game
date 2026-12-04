@@ -65,7 +65,17 @@ const clickedButton = [
     [32, 92, 1, 1, 2, 7],
     [45, 2, 1, 3, 3, 0]
 ];
-
+const area = document.getElementById("button-game");
+const here = document.getElementById("here")
+const inside = clickedButton.forEach((subArray) => {
+    subArray.forEach((itemContent) => {
+    const thebuttons = document.createElement('button');
+    thebuttons.textContent = 'click me!';
+    thebuttons.addEventListener.onclick = here.textContent = itemContent;
+    });
+    
+    area.appendChild(thebuttons);
+});
 
 
 // const ansCountdown = ["3", "2", "1"]
