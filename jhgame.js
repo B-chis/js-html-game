@@ -9,13 +9,28 @@ function numSum() {
     y = Math.floor(Math.random() * 20) + 1
 
     document.getElementById("question").innerHTML = "What is the solution?";
-    document.getElementById("hi").innerHTML = x;
-    document.getElementById("hi").innerHTML += " + ";
-    document.getElementById("hi").innerHTML += y;
-    document.getElementById("hi").innerHTML += " = "
+    document.getElementById("equation").innerHTML = x;
+    document.getElementById("equation").innerHTML += " + ";
+    document.getElementById("equation").innerHTML += y;
+    document.getElementById("equation").innerHTML += " = "
 }
+//callback the answer to the equation above
+const answerTest = numSum(x + y);
+//set and if else statemen that sends an alert if the answer is wrong/right from input
 
+const form = document.getElementById("dialog")
 
+document.getElementById("submitted").onclick = 
+function resulted() {
+const answer = document.createElement("dialog");
+answer.textContent = "Correct"
+const container = document.getElementById("submitted");
+container.target.after(answer);
+}
+//somehow retrieve the input from user
+//const userInner = document.getElementById("ans");
+//const theirAns = input.value;
+//console.log(input.value);
 
 /*const closethat = document.getElementById("test")
 closethat.close()
