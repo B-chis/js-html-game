@@ -56,7 +56,18 @@ for (let i = 0; i < insertUsrAns.length; i++) {
     
 });
 
-//const arr1 = ["...", "play", "Jeopardy", "!"];
+// const arr1 = ["...", "play", "Jeopardy", "!"];
+// arr1.unshift("Let's");
+
+const clickedButton = [
+    [3 , 4 , 7, 8, 9, 1],
+    [20, 7, 2, 8, 2, 63 ],
+    [32, 92, 1, 1, 2, 7],
+    [45, 2, 1, 3, 3, 0]
+];
+
+
+
 // const ansCountdown = ["3", "2", "1"]
 // // ansCountdown.push("REVEAL");
 // // ansCountdown.unshift("5", "4");
@@ -69,6 +80,7 @@ for (let i = 0; i < insertUsrAns.length; i++) {
 //     } else {
 //         clearInterval(countIt);
 //     }
+
 
 
 
