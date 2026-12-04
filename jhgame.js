@@ -15,10 +15,22 @@ function numSum() {
     document.getElementById("equation").innerHTML += " = "
 }
 //callback the answer to the equation above
-const answerTest = numSum(x + y);
+const inputAns = document.getElementById("ans");
+const clickIt = document.getElementById("sumbitted");
+clickIt.addEventListener("click", () => {
+    const compare = inputAns.value; 
+    document.getElementById("yo").innerHTML += compare + "bro"
+});
+
+/*async function answersthe() {
+    const ansq = await numSum();
+    numSum 
+    document.getElementById("yo").innerHTML += "bro"
+}
+//numSum(x + y);
 //set and if else statemen that sends an alert if the answer is wrong/right from input
 
-const form = document.getElementById("dialog")
+/*const form = document.getElementById("dialog")
 
 document.getElementById("submitted").onclick = 
 function resulted() {
