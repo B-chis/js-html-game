@@ -66,6 +66,8 @@ const clickedButton = [
     [45, 2, 1, 3, 3, 0]
 ];
 const area = document.getElementById("button-game");
+area.style.display = 'grid';
+area.style.gridTemplateColumns = 'repeat(6, 1fr)';
 const here = document.getElementById("here")
 const inside = clickedButton.forEach((subArray) => {
     subArray.forEach((itemContent) => {
@@ -78,6 +80,7 @@ const inside = clickedButton.forEach((subArray) => {
     area.appendChild(thebuttons);
 });
 });
+
 
 
 // const ansCountdown = ["3", "2", "1"]
