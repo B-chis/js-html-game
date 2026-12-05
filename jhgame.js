@@ -71,10 +71,12 @@ const inside = clickedButton.forEach((subArray) => {
     subArray.forEach((itemContent) => {
     const thebuttons = document.createElement('button');
     thebuttons.textContent = 'click me!';
-    thebuttons.addEventListener.onclick = here.textContent = itemContent;
+    thebuttons.addEventListener('click', () => {
+         here.textContent = itemContent;
     });
     
     area.appendChild(thebuttons);
+});
 });
 
 
