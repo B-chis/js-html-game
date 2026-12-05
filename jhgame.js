@@ -68,13 +68,14 @@ const clickedButton = [
 const area = document.getElementById("button-game");
 area.style.display = 'grid';
 area.style.gridTemplateColumns = 'repeat(6, 1fr)';
+area.style.gridTemplateRows = 'repeat(4, 60px)';
 const here = document.getElementById("here")
 const inside = clickedButton.forEach((subArray) => {
     subArray.forEach((itemContent) => {
     const thebuttons = document.createElement('button');
     thebuttons.textContent = 'click me!';
     thebuttons.addEventListener('click', () => {
-         here.textContent = itemContent;
+         here.innerText = itemContent;
     });
     
     area.appendChild(thebuttons);
